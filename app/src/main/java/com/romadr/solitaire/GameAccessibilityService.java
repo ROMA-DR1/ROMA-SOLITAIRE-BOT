@@ -1,6 +1,7 @@
 package com.romadr.solitaire;
 
 import android.accessibilityservice.AccessibilityService;
+import android.accessibilityservice.GestureDescription;
 import android.accessibilityservice.AccessibilityService.ScreenshotResult;
 import android.graphics.Bitmap;
 import android.graphics.ColorSpace;
